@@ -1,6 +1,6 @@
 # Miami Jobs
 
-Open roles in Miami: 16 roles at 12 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-11-27.
+Open roles in Miami: 16 roles at 12 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-11-28.
 
 All 16 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
@@ -20,8 +20,8 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| Luxor Technology Corporation | Business Development – Energy | Miami, FL | Nov 27 | [Apply](https://jobs.ashbyhq.com/luxor/097aeb96-453f-4c42-b04b-86ad5c7f3565) · [Find the hiring manager](https://warmada.com/job/luxor-technology-corporation-business-development-energy-952c1f3f-5720-4f25-ab0e-36a22863a0a6?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=miami) | Insurtech Sales Advocate - Remote | Miami, Florida | Nov 25 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/c2ba0aaa-32a0-4f27-acf3-316008071254) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurtech-sales-advocate-remote-2ced4893-8f98-439e-adcb-31a1177f7449?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| Luxor Technology Corporation | Business Development – Energy | Miami, FL | Nov 24 | [Apply](https://jobs.ashbyhq.com/luxor/3686cf8f-4a7e-4a17-9ec8-3afc4153f4ba) · [Find the hiring manager](https://warmada.com/job/luxor-technology-corporation-business-development-energy-8ba8bb11-7f4c-4d3e-86db-70c8ad13fb4a?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Lucid Motors](https://warmada.com/companies/lucid-motors?utm_source=github&utm_medium=list&utm_campaign=miami) | Sales Specialist | Miami, FL | Nov 24 | [Apply](https://lucidmotors.com/careers/search/5308126007?gh_jid=5308126007) · [Find the hiring manager](https://warmada.com/job/lucid-motors-sales-specialist-6a565dee-bf16-49af-8ad3-bb6eed33f3ad?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=miami) | Samsung Field Sales Manager - Bilingual | Miami, FL | Nov 20 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Miami-FL/Samsung-Field-Sales-Manager---Bilingual_REQ_117132) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-samsung-field-sales-manager-bilingual-87de9fcd-6994-43e0-b5b4-092aa366cfe9?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Live Parallel](https://warmada.com/companies/live-parallel?utm_source=github&utm_medium=list&utm_campaign=miami) | Part Time Lead Retail Sales Associate 18-25 hours/week | Miami, FL (72nd St.) | Nov 16 | [Apply](https://job-boards.greenhouse.io/liveparalleljobs/jobs/8945609002) · [Find the hiring manager](https://warmada.com/job/live-parallel-part-time-lead-retail-sales-associate-18-25-hours-week-c0e811b1-c52a-4894-9632-9db174e6d25f?utm_source=github&utm_medium=list&utm_campaign=miami) |
