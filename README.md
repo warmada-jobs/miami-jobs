@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 12 roles at 10 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-11-30.
+Open roles in Miami: 11 roles at 9 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-02.
 
-All 12 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 11 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Software Engineering (1) · Sales (4) · Other (7)
+**By role:** Software Engineering (1) · Sales (4) · Other (6)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -25,7 +25,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Lucid Motors](https://warmada.com/companies/lucid-motors?utm_source=github&utm_medium=list&utm_campaign=miami) | Sales Specialist | Miami, FL | Nov 24 | [Apply](https://lucidmotors.com/careers/search/5308126007?gh_jid=5308126007) · [Find the hiring manager](https://warmada.com/job/lucid-motors-sales-specialist-6a565dee-bf16-49af-8ad3-bb6eed33f3ad?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=miami) | Samsung Field Sales Manager - Bilingual | Miami, FL | Nov 20 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Miami-FL/Samsung-Field-Sales-Manager---Bilingual_REQ_117132) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-samsung-field-sales-manager-bilingual-87de9fcd-6994-43e0-b5b4-092aa366cfe9?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Other (7)
+## Other (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -35,4 +35,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Palette Media](https://warmada.com/companies/palette-media?utm_source=github&utm_medium=list&utm_campaign=miami) | Executive Producer | Miami, FL | Nov 19 | [Apply](https://jobs.ashbyhq.com/palette-media/b2846983-4f0b-4302-9e77-5d59de0a35d4) · [Find the hiring manager](https://warmada.com/job/palette-media-executive-producer-1b18b269-192f-41f9-b33a-1a36e95c8c32?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Palette Media](https://warmada.com/companies/palette-media?utm_source=github&utm_medium=list&utm_campaign=miami) | Personal Assistant | Miami, FL | Nov 19 | [Apply](https://jobs.ashbyhq.com/palette-media/6ac93d31-2dc5-4592-a7d4-c4762f060e3a) · [Find the hiring manager](https://warmada.com/job/palette-media-personal-assistant-a3c68872-9e90-46f2-b2ff-33f07e50ecc1?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=miami) | Deployment Technician | Miami, Florida, United States | Nov 18 | [Apply](https://eosits.com/company/careers/?gh_jid=8949064002) · [Find the hiring manager](https://warmada.com/job/eos-deployment-technician-23854496-d234-4b2d-8f24-8b38433dae3b?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| [Hillel International](https://warmada.com/companies/hillel-international?utm_source=github&utm_medium=list&utm_campaign=miami) | Campus Rabbi at University of Miami Hillel | Miami, Florida, United States | Nov 17 | [Apply](https://job-boards.greenhouse.io/hillel/jobs/4755538005) · [Find the hiring manager](https://warmada.com/job/hillel-international-campus-rabbi-at-university-of-miami-hillel-acdeca2e-8106-407a-89c5-7402565199aa?utm_source=github&utm_medium=list&utm_campaign=miami) |
