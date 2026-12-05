@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 11 roles at 9 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-04.
+Open roles in Miami: 12 roles at 11 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-05.
 
-All 11 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 12 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Marketing (1) · Sales (3) · Other (7)
+**By role:** Marketing (1) · Sales (3) · Customer Success (1) · Operations (1) · Other (6)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -24,7 +24,19 @@ A bad listing? Email hello@warmada.com with the link.
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=miami) | Insurtech Sales Advocate - Remote | Miami, Florida | Dec 2 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/85a445e7-5e89-490a-89d7-f1aeef8f2134) · [Find the hiring manager](https://warmada.com/job/jerry-ai-insurtech-sales-advocate-remote-9ccdfa0f-bd94-487f-aa28-eb83496104ed?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Lucid Motors](https://warmada.com/companies/lucid-motors?utm_source=github&utm_medium=list&utm_campaign=miami) | Sales Specialist | Miami, FL | Nov 24 | [Apply](https://lucidmotors.com/careers/search/5308126007?gh_jid=5308126007) · [Find the hiring manager](https://warmada.com/job/lucid-motors-sales-specialist-6a565dee-bf16-49af-8ad3-bb6eed33f3ad?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Other (7)
+## Customer Success (1)
+
+| Company | Role | Location | Posted | Links |
+| --- | --- | --- | --- | --- |
+| [Ripple](https://warmada.com/companies/ripple?utm_source=github&utm_medium=list&utm_campaign=miami) | Senior Manager, Professional Services | Miami, FL, United States | Dec 4 | [Apply](https://ripple.com/careers/all-jobs/job/8247085?gh_jid=8247085) · [Find the hiring manager](https://warmada.com/job/ripple-senior-manager-professional-services-9df7535e-ba66-46bf-8fc0-6e93132f9c20?utm_source=github&utm_medium=list&utm_campaign=miami) |
+
+## Operations (1)
+
+| Company | Role | Location | Posted | Links |
+| --- | --- | --- | --- | --- |
+| [Serve Robotics](https://warmada.com/companies/serve-robotics?utm_source=github&utm_medium=list&utm_campaign=miami) | Regional Operations Manager | Miami, FL | Dec 4 | [Apply](https://jobs.ashbyhq.com/serverobotics/fa92b394-fc07-4b00-b60a-ee23c93400bd) · [Find the hiring manager](https://warmada.com/job/serve-robotics-regional-operations-manager-6bc2260b-d401-42a5-82ef-c836094bc7e3?utm_source=github&utm_medium=list&utm_campaign=miami) |
+
+## Other (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -34,4 +46,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Assistant General Manager ($1,500 Sign On Bonus) | MIAMI, FL, 33137 | Dec 1 | [Apply](https://www.bozzuto.com/careers/job-search/5497707008/?gh_jid=5497707008) · [Find the hiring manager](https://warmada.com/job/bozzuto-assistant-general-manager-1-500-sign-on-bonus-83701971-98c6-41b4-845a-1ce5d506fdb8?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [CoreWeave](https://warmada.com/companies/coreweave?utm_source=github&utm_medium=list&utm_campaign=miami) | Inventory Control Specialist - Miami, FL | Miami, FL | Nov 25 | [Apply](https://coreweave.com/careers/job?4732156006&board=coreweave&gh_jid=4732156006) · [Find the hiring manager](https://warmada.com/job/coreweave-inventory-control-specialist-miami-fl-b357803e-2319-4474-9e55-ca0519503f69?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Maintenance Technician | MIAMI, FL, 33177 | Nov 24 | [Apply](https://www.bozzuto.com/careers/job-search/5489770008/?gh_jid=5489770008) · [Find the hiring manager](https://warmada.com/job/bozzuto-maintenance-technician-aa333cd9-7161-4985-acfb-f15f921bb360?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Overnight Concierge (Sun-Thurs, 11p-7a) - Miami, FL | MIAMI, FL, 33127 | Nov 20 | [Apply](https://www.bozzuto.com/careers/job-search/5486683008/?gh_jid=5486683008) · [Find the hiring manager](https://warmada.com/job/bozzuto-overnight-concierge-sun-thurs-11p-7a-miami-fl-36f158b3-4c24-448a-af99-321d8509ba11?utm_source=github&utm_medium=list&utm_campaign=miami) |
