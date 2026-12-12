@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 12 roles at 12 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-11.
+Open roles in Miami: 14 roles at 12 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-12.
 
-All 12 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 14 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Marketing (1) · Sales (3) · Customer Success (1) · Operations (1) · Legal & Compliance (1) · Other (5)
+**By role:** Marketing (1) · Sales (5) · Customer Success (1) · Operations (1) · Legal & Compliance (1) · Other (5)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -16,10 +16,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=miami) | Community Manager-Cortland Kings Meadow | Miami, FL | Dec 2 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4520576009) · [Find the hiring manager](https://warmada.com/job/cortland-community-manager-cortland-kings-meadow-08af081a-bb8f-4fdf-8fdf-9864427d122f?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Sales (3)
+## Sales (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=miami) | Sales Representative | Miami | Dec 10 | [Apply](https://jobs.ashbyhq.com/Clera/ba2496c2-8a34-427f-a7b0-7cde5e835268) · [Find the hiring manager](https://warmada.com/job/clera-sales-representative-6aaafaff-8e22-4ddc-97cd-40f40864d939?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| NeueHealth | VP, Business Development | Miami, Florida, United States | Dec 9 | [Apply](https://job-boards.greenhouse.io/neuehealth/jobs/6285381004) · [Find the hiring manager](https://warmada.com/job/neuehealth-vp-business-development-fd2ebb9d-b636-4893-b94e-6090549d2dce?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=miami) | Account Executive, Document Solutions | Miami | Dec 9 | [Apply](https://jobs.ashbyhq.com/Clera/141753df-88fc-4abb-9f20-a87f5851f9e5) · [Find the hiring manager](https://warmada.com/job/clera-account-executive-document-solutions-edd5509d-a3ab-45c6-af98-295b717b4009?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Live Parallel](https://warmada.com/companies/live-parallel?utm_source=github&utm_medium=list&utm_campaign=miami) | Part-Time Retail Sales Associate 1-2 days/week | Miami, FL (72nd St.) | Dec 3 | [Apply](https://job-boards.greenhouse.io/liveparalleljobs/jobs/8970623002) · [Find the hiring manager](https://warmada.com/job/live-parallel-part-time-retail-sales-associate-1-2-days-week-8c24dbed-0cb2-4b3c-a217-610af6f28689?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | Luxor Technology Corporation | Energy Account Executive | Miami, FL | Dec 3 | [Apply](https://jobs.ashbyhq.com/luxor/097aeb96-453f-4c42-b04b-86ad5c7f3565) · [Find the hiring manager](https://warmada.com/job/luxor-technology-corporation-energy-account-executive-952c1f3f-5720-4f25-ab0e-36a22863a0a6?utm_source=github&utm_medium=list&utm_campaign=miami) |
@@ -46,8 +48,8 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Assistant Maintenance Manager | MIAMI, FL, 33127 | Dec 10 | [Apply](https://www.bozzuto.com/careers/job-search/5507629008/?gh_jid=5507629008) · [Find the hiring manager](https://warmada.com/job/bozzuto-assistant-maintenance-manager-6aac0adc-9fd2-4640-8297-2abfb6a46508?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Kaseya Careers](https://warmada.com/companies/kaseya-careers?utm_source=github&utm_medium=list&utm_campaign=miami) | Vice President, Security Operations | Miami, FL | Dec 8 | [Apply](https://www.kaseya.com/careers/jobs/id/6268529004/?gh_jid=6268529004) · [Find the hiring manager](https://warmada.com/job/kaseya-careers-vice-president-security-operations-b21e7ac2-39b1-4dae-9d28-c39445068339?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=miami) | Samsung Bilingual Experience Consultant Lead | Miami, FL | Dec 2 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Miami-FL/Samsung-Experience-Consultant-Lead_REQ_117247) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-samsung-bilingual-experience-consultant-lead-2faa94cd-cdb9-4252-80e2-eed1767a5cc0?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [House Rx](https://warmada.com/companies/house-rx?utm_source=github&utm_medium=list&utm_campaign=miami) | Specialty Pharmacist - Miami, FL | Miami, FL | Dec 1 | [Apply](https://www.houserx.com/careers?gh_jid=4759737005) · [Find the hiring manager](https://warmada.com/job/house-rx-specialty-pharmacist-miami-fl-59f7e7e9-f181-4ea4-afcd-686b5dc562c1?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Assistant General Manager ($1,500 Sign On Bonus) | MIAMI, FL, 33137 | Dec 1 | [Apply](https://www.bozzuto.com/careers/job-search/5497707008/?gh_jid=5497707008) · [Find the hiring manager](https://warmada.com/job/bozzuto-assistant-general-manager-1-500-sign-on-bonus-83701971-98c6-41b4-845a-1ce5d506fdb8?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=miami) | Heavy Equipment Field Lube Technician (PM Mechanic) | Miami, FL | Nov 27 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8421084) · [Find the hiring manager](https://warmada.com/job/equipmentshare-heavy-equipment-field-lube-technician-pm-mechanic-ba61249b-d8a4-4f88-a6c2-6c4ce6c56051?utm_source=github&utm_medium=list&utm_campaign=miami) |
