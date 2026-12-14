@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 16 roles at 13 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-13.
+Open roles in Miami: 17 roles at 14 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-14.
 
-All 16 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 17 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Marketing (1) · Sales (5) · Customer Success (1) · Operations (1) · Legal & Compliance (1) · Other (7)
+**By role:** Marketing (1) · Sales (5) · Customer Success (2) · Operations (1) · Legal & Compliance (1) · Other (7)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -26,11 +26,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Live Parallel](https://warmada.com/companies/live-parallel?utm_source=github&utm_medium=list&utm_campaign=miami) | Part-Time Retail Sales Associate 1-2 days/week | Miami, FL (72nd St.) | Dec 3 | [Apply](https://job-boards.greenhouse.io/liveparalleljobs/jobs/8970623002) · [Find the hiring manager](https://warmada.com/job/live-parallel-part-time-retail-sales-associate-1-2-days-week-8c24dbed-0cb2-4b3c-a217-610af6f28689?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | Luxor Technology Corporation | Energy Account Executive | Miami, FL | Dec 3 | [Apply](https://jobs.ashbyhq.com/luxor/097aeb96-453f-4c42-b04b-86ad5c7f3565) · [Find the hiring manager](https://warmada.com/job/luxor-technology-corporation-energy-account-executive-952c1f3f-5720-4f25-ab0e-36a22863a0a6?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Customer Success (1)
+## Customer Success (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Palantir](https://warmada.com/companies/palantir?utm_source=github&utm_medium=list&utm_campaign=miami) | Support Engineer | Miami, FL | Dec 8 | [Apply](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) · [Find the hiring manager](https://warmada.com/job/palantir-support-engineer-b5faa128-78bc-4371-93f4-9f532faf29f7?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| Matia | Technical Support Engineer | NY / Miami / US Remote | Dec 7 | [Apply](https://jobs.ashbyhq.com/matia/948154e5-4a75-4e09-821a-992bae22815b) · [Find the hiring manager](https://warmada.com/job/matia-technical-support-engineer-9e2f77df-66b9-423f-a672-54e1769ce5df?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
 ## Operations (1)
 
