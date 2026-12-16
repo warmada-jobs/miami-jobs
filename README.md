@@ -1,25 +1,20 @@
 # Miami Jobs
 
-Open roles in Miami: 18 roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-16.
+Open roles in Miami: 22 roles at 17 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-16.
 
-All 18 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 22 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Marketing (1) · Sales (7) · Customer Success (2) · Operations (1) · Legal & Compliance (1) · Other (6)
+**By role:** Sales (8) · Customer Success (2) · Operations (1) · Legal & Compliance (1) · Other (10)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Marketing (1)
+## Sales (8)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=miami) | Community Manager-Cortland Kings Meadow | Miami, FL | Dec 2 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4520576009) · [Find the hiring manager](https://warmada.com/job/cortland-community-manager-cortland-kings-meadow-08af081a-bb8f-4fdf-8fdf-9864427d122f?utm_source=github&utm_medium=list&utm_campaign=miami) |
-
-## Sales (7)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
+| [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=miami) | Customer Growth Account Executive - Miami, FL | Miami, FL | Dec 15 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8486737) · [Find the hiring manager](https://warmada.com/job/toast-customer-growth-account-executive-miami-fl-29d80887-c6f2-4b09-b80d-f5806776a9f4?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | Upguard | Sales Engineer | Miami | Dec 14 | [Apply](https://jobs.ashbyhq.com/upguard/7f371267-6e18-4423-b462-da9284aa7c2d) · [Find the hiring manager](https://warmada.com/job/upguard-sales-engineer-ee9971e2-d3ab-484a-a68a-3d4234c74219?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=miami) | Clinical Partnerships Manager - Miami, FL | Miami, FL | Dec 14 | [Apply](https://jobs.ashbyhq.com/nabihealth/3a309e10-9789-4305-92c4-c2d7ee2966aa) · [Find the hiring manager](https://warmada.com/job/nabi-clinical-partnerships-manager-miami-fl-a220d04a-bd1e-4617-8319-0204cfba7311?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Kaseya Careers](https://warmada.com/companies/kaseya-careers?utm_source=github&utm_medium=list&utm_campaign=miami) | Manager, Sales Development Representative | Miami, FL | Dec 11 | [Apply](https://www.kaseya.com/careers/jobs/id/6285265004/?gh_jid=6285265004) · [Find the hiring manager](https://warmada.com/job/kaseya-careers-manager-sales-development-representative-99989e4b-e3a6-49ae-8f5d-2a03da93328b?utm_source=github&utm_medium=list&utm_campaign=miami) |
@@ -47,13 +42,17 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=miami) | Employment Counsel | Atlanta, Georgia, United States; Dallas, Texas, United States; Miami, Florida, United States | Dec 9 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8457851) · [Find the hiring manager](https://warmada.com/job/flexport-employment-counsel-b80583bd-669a-4c85-9a9c-33feaabd532a?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Other (6)
+## Other (10)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [CaptiveAire](https://warmada.com/companies/captiveaire?utm_source=github&utm_medium=list&utm_campaign=miami) | Commercial HVAC Service Technician | Miami, FL | Dec 15 | [Apply](https://www.captiveaire.com/Careers/Opening.asp?id=8987457002&gh_jid=8987457002) · [Find the hiring manager](https://warmada.com/job/captiveaire-commercial-hvac-service-technician-be50bd0e-e10d-4eb9-9bff-2be476532ea8?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Maintenance Technician | MIAMI, FL, 33137 | Dec 15 | [Apply](https://www.bozzuto.com/careers/job-search/5510775008/?gh_jid=5510775008) · [Find the hiring manager](https://warmada.com/job/bozzuto-maintenance-technician-58a570f1-0b69-4444-a3f0-ca2c483300cd?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Porter | MIAMI, FL, 33177 | Dec 15 | [Apply](https://www.bozzuto.com/careers/job-search/5510489008/?gh_jid=5510489008) · [Find the hiring manager](https://warmada.com/job/bozzuto-porter-45951658-008c-4e13-a695-34a1f0d7fb35?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=miami) | Territory Manager - Miami, FL | Miami, FL | Dec 14 | [Apply](https://jobs.ashbyhq.com/nabihealth/2a01c170-0ccd-411e-81f0-a6a482c6efe3) · [Find the hiring manager](https://warmada.com/job/nabi-territory-manager-miami-fl-f75b7317-e362-4cad-a9f5-7b199d9ed8cd?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Monks](https://warmada.com/companies/monks?utm_source=github&utm_medium=list&utm_campaign=miami) | VP, Accounts | Miami | Dec 13 | [Apply](https://www.monks.com/careers/6291096004/job?gh_jid=6291096004) · [Find the hiring manager](https://warmada.com/job/monks-vp-accounts-d673c3e0-c947-4a71-8b99-87b88a817454?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Neko Health](https://warmada.com/companies/neko-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Medical Assistant Trainer | Miami | Dec 11 | [Apply](https://jobs.ashbyhq.com/neko-health/35e3efe3-c033-4bc9-b544-00c6c624b140) · [Find the hiring manager](https://warmada.com/job/neko-health-medical-assistant-trainer-cc622fc8-cccb-4b0a-a245-70b89d0d8caa?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Assistant Maintenance Manager | MIAMI, FL, 33127 | Dec 10 | [Apply](https://www.bozzuto.com/careers/job-search/5507629008/?gh_jid=5507629008) · [Find the hiring manager](https://warmada.com/job/bozzuto-assistant-maintenance-manager-6aac0adc-9fd2-4640-8297-2abfb6a46508?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Neko Health](https://warmada.com/companies/neko-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Laboratory Technologist | Miami | Dec 9 | [Apply](https://jobs.ashbyhq.com/neko-health/1764edde-f3c4-430b-9b40-0b9888c5bf9e) · [Find the hiring manager](https://warmada.com/job/neko-health-laboratory-technologist-1a401ade-4706-467e-9713-ef9773df4efc?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| [New Relic](https://warmada.com/companies/new-relic?utm_source=github&utm_medium=list&utm_campaign=miami) | Technical Success Manager I - Onboarding &amp; Value Realization | Atlanta, Georgia, USA; Austin, Texas, USA; Boston, Massachusetts, USA; Charlotte, North Carolina, USA; Chicago, Illinois, USA; Miami, Florida, USA; New York City, New York, USA | Dec 8 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5499837008) · [Find the hiring manager](https://warmada.com/job/new-relic-technical-success-manager-i-onboarding-and-value-realization-2bf306bf-02ad-4203-a2e7-996a7622aa1c?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Kaseya Careers](https://warmada.com/companies/kaseya-careers?utm_source=github&utm_medium=list&utm_campaign=miami) | Vice President, Security Operations | Miami, FL | Dec 8 | [Apply](https://www.kaseya.com/careers/jobs/id/6268529004/?gh_jid=6268529004) · [Find the hiring manager](https://warmada.com/job/kaseya-careers-vice-president-security-operations-b21e7ac2-39b1-4dae-9d28-c39445068339?utm_source=github&utm_medium=list&utm_campaign=miami) |
