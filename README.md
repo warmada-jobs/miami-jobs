@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 24 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-18.
+Open roles in Miami: 24 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-19.
 
 All 24 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Sales (5) · Customer Success (2) · Operations (5) · Legal & Compliance (1) · Other (11)
+**By role:** Sales (5) · Customer Success (2) · Operations (4) · Legal & Compliance (1) · Other (12)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor, BambooHR, Rippling and SmartRecruiters every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -27,15 +27,14 @@ A bad listing? Email hello@warmada.com with the link.
 | [Palantir](https://warmada.com/companies/palantir?utm_source=github&utm_medium=list&utm_campaign=miami) | Support Engineer | Miami, FL | Dec 8 | [Apply](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) · [Find the hiring manager](https://warmada.com/job/palantir-support-engineer-b5faa128-78bc-4371-93f4-9f532faf29f7?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Matia](https://warmada.com/companies/matia?utm_source=github&utm_medium=list&utm_campaign=miami) | Technical Support Engineer | NY / Miami / US Remote | Dec 7 | [Apply](https://jobs.ashbyhq.com/matia/948154e5-4a75-4e09-821a-992bae22815b) · [Find the hiring manager](https://warmada.com/job/matia-technical-support-engineer-9e2f77df-66b9-423f-a672-54e1769ce5df?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Operations (5)
+## Operations (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
-| [Waymo](https://warmada.com/companies/waymo?utm_source=github&utm_medium=list&utm_campaign=miami) | Senior Category Manager, Indirect Procurement | Atlanta, GA; Austin, TX; Dallas, TX; Houston, TX; Los Angeles, CA; Miami, FL; Nashville, TN; Orlando, FL; Phoenix, AZ; San Antonio, TX; San Francisco Bay Area, CA; New York, NY; Washington DC | Dec 17 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8485548) · [Find the hiring manager](https://warmada.com/job/waymo-senior-category-manager-indirect-procurement-27eb5154-d204-44ae-9f6f-c8bf7741ae8a?utm_source=github&utm_medium=list&utm_campaign=miami) |
+| [Orchestra](https://warmada.com/companies/orchestra?utm_source=github&utm_medium=list&utm_campaign=miami) | Senior Vice President, People Strategy &amp; Business Operations | New York, N.Y., Washington, D.C., Boston, M.A., Miami, F.L., Seattle, W.A., San Francisco, C.A., San Diego, C.A., Los Angeles, C.A. | Dec 18 | [Apply](https://job-boards.greenhouse.io/orchestra/jobs/8990414002) · [Find the hiring manager](https://warmada.com/job/orchestra-senior-vice-president-people-strategy-and-business-operations-876d7889-af3a-47f4-979e-ad69737f6874?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=miami) | Team Lead, Ground Operations (2nd Shift) | Miami, FL | Dec 16 | [Apply](https://jobs.lever.co/zoox/7e869fac-be5b-4587-a05c-37cb6be4dc50) · [Find the hiring manager](https://warmada.com/job/zoox-team-lead-ground-operations-2nd-shift-912a486b-0a3c-459c-8780-bfc784334238?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Matia](https://warmada.com/companies/matia?utm_source=github&utm_medium=list&utm_campaign=miami) | Business Operations Associate | Miami | Dec 15 | [Apply](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) · [Find the hiring manager](https://warmada.com/job/matia-business-operations-associate-0f0df5da-7f5f-45b5-ad55-96e29b49d424?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=miami) | Dell Bilingual Retail Program Manager (English/Portuguese) | Miami, FL | Dec 12 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Miami-FL/Dell-Bilingual-Retail-Program-Manager--English-Portuguese-_REQ_118354) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-dell-bilingual-retail-program-manager-english-portuguese-82110176-b58e-4f20-bf0f-605d0823b9b5?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| [Serve Robotics](https://warmada.com/companies/serve-robotics?utm_source=github&utm_medium=list&utm_campaign=miami) | Regional Operations Manager | Miami, FL | Dec 4 | [Apply](https://jobs.ashbyhq.com/serverobotics/fa92b394-fc07-4b00-b60a-ee23c93400bd) · [Find the hiring manager](https://warmada.com/job/serve-robotics-regional-operations-manager-6bc2260b-d401-42a5-82ef-c836094bc7e3?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
 ## Legal & Compliance (1)
 
@@ -43,10 +42,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Flexport](https://warmada.com/companies/flexport?utm_source=github&utm_medium=list&utm_campaign=miami) | Employment Counsel | Atlanta, Georgia, United States; Dallas, Texas, United States; Miami, Florida, United States | Dec 9 | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8457851) · [Find the hiring manager](https://warmada.com/job/flexport-employment-counsel-b80583bd-669a-4c85-9a9c-33feaabd532a?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Other (11)
+## Other (12)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Industrious](https://warmada.com/companies/industrious?utm_source=github&utm_medium=list&utm_campaign=miami) | Member Experience Manager - South Florida | Miami | Dec 18 | [Apply](https://jobs.ashbyhq.com/industrious/5b50e441-cb2f-4903-b7c2-93ebb618670f) · [Find the hiring manager](https://warmada.com/job/industrious-member-experience-manager-south-florida-16c86e59-40c6-4b7c-a7db-35a9c87d32a2?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Centrum Health](https://warmada.com/companies/centrum-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Greeter | Miami, Florida, United States | Dec 17 | [Apply](https://job-boards.greenhouse.io/centrumhealth/jobs/6296562004) · [Find the hiring manager](https://warmada.com/job/centrum-health-greeter-6d715a4d-1504-4df6-8c16-036ae6453a5f?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Neko Health](https://warmada.com/companies/neko-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Laboratory Technical Supervisor | Miami | Dec 16 | [Apply](https://jobs.ashbyhq.com/neko-health/0d284047-da81-49cb-be7f-4fce2c125d66) · [Find the hiring manager](https://warmada.com/job/neko-health-laboratory-technical-supervisor-5dbbf060-2db8-4a19-865b-1e8380d31695?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Neko Health](https://warmada.com/companies/neko-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Laboratory Technologist | Miami | Dec 16 | [Apply](https://jobs.ashbyhq.com/neko-health/1764edde-f3c4-430b-9b40-0b9888c5bf9e) · [Find the hiring manager](https://warmada.com/job/neko-health-laboratory-technologist-1a401ade-4706-467e-9713-ef9773df4efc?utm_source=github&utm_medium=list&utm_campaign=miami) |
