@@ -1,10 +1,10 @@
 # Miami Jobs
 
-Open roles in Miami: 68 roles at 31 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-26.
+Open roles in Miami: 67 roles at 31 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=miami).** Last updated 2026-12-27.
 
-All 68 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
+All 67 are listed below. Browse the newest on [warmada.com/jobs/miami](https://warmada.com/jobs/miami?utm_source=github&utm_medium=list&utm_campaign=miami).
 
-**By role:** Software Engineering (3) · Data (3) · Design (2) · Marketing (4) · Sales (19) · Customer Success (1) · Operations (6) · Finance (2) · HR & Recruiting (1) · Legal & Compliance (2) · Research & Science (2) · Healthcare (1) · Other (22)
+**By role:** Software Engineering (3) · Data (3) · Design (2) · Marketing (4) · Sales (19) · Customer Success (1) · Operations (6) · Finance (2) · HR & Recruiting (1) · Legal & Compliance (2) · Research & Science (2) · Healthcare (1) · Other (21)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Miami. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -116,7 +116,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Neko Health](https://warmada.com/companies/neko-health?utm_source=github&utm_medium=list&utm_campaign=miami) | Medical Assistant Trainer | Miami, Florida, United States | Dec 22 | [Apply](https://jobs.ashbyhq.com/neko-health/35e3efe3-c033-4bc9-b544-00c6c624b140) · [Find the hiring manager](https://warmada.com/job/neko-health-medical-assistant-trainer-cc622fc8-cccb-4b0a-a245-70b89d0d8caa?utm_source=github&utm_medium=list&utm_campaign=miami) |
 
-## Other (22)
+## Other (21)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -141,4 +141,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Maintenance Technician | MIAMI, FL, 33137 | Dec 15 | [Apply](https://www.bozzuto.com/careers/job-search/5510775008/?gh_jid=5510775008) · [Find the hiring manager](https://warmada.com/job/bozzuto-maintenance-technician-58a570f1-0b69-4444-a3f0-ca2c483300cd?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=miami) | Groundskeeper | MIAMI, FL, 33177 | Dec 15 | [Apply](https://www.bozzuto.com/careers/job-search/5510489008/?gh_jid=5510489008) · [Find the hiring manager](https://warmada.com/job/bozzuto-porter-45951658-008c-4e13-a695-34a1f0d7fb35?utm_source=github&utm_medium=list&utm_campaign=miami) |
 | [Monks](https://warmada.com/companies/monks?utm_source=github&utm_medium=list&utm_campaign=miami) | VP, Accounts | Miami | Dec 13 | [Apply](https://www.monks.com/careers/6291096004/job?gh_jid=6291096004) · [Find the hiring manager](https://warmada.com/job/monks-vp-accounts-d673c3e0-c947-4a71-8b99-87b88a817454?utm_source=github&utm_medium=list&utm_campaign=miami) |
-| [Santander](https://warmada.com/companies/santander?utm_source=github&utm_medium=list&utm_campaign=miami) | Transaction Management Associate | Miami | Dec 13 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Miami/Transaction-Management-Associate_Req1641964) · [Find the hiring manager](https://warmada.com/job/santander-transaction-management-associate-1b973241-1359-40e3-bbee-04eea6e34adf?utm_source=github&utm_medium=list&utm_campaign=miami) |
